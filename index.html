@@ -535,11 +535,10 @@
     }
 
     .portfolio-grid {
-      display: flex;
-      justify-content: center;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
       gap: 16px;
-      flex-wrap: wrap;
-      max-width: 800px;
+      max-width: 600px;
       margin: 0 auto;
     }
 
@@ -553,7 +552,7 @@
       display: flex;
       align-items: center;
       gap: 14px;
-      min-width: 220px;
+      width: 100%;
     }
 
     .portfolio-card:hover {
@@ -698,7 +697,7 @@
     <div class="compare-card ours">
       <h3><span>&#128994;</span> What We Offer</h3>
       <ul class="compare-list">
-        <li><span class="icon">&#10003;</span> From €700 — full professional website</li>
+        <li><span class="icon">&#10003;</span> Fixed price as per your requirements </li>
         <li><span class="icon">&#10003;</span> <strong>Zero monthly fees</strong> from us</li>
         <li><span class="icon">&#10003;</span> <strong>100% responsibility</strong> for future bugs</li>
         <li><span class="icon">&#10003;</span> Admin panel — change everything yourself</li>
@@ -706,6 +705,52 @@
         <li><span class="icon">&#10003;</span> One price, everything included</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="how-section">
+  <div class="section-label">How It Works</div>
+  <h2 class="section-title">3 Simple Steps</h2>
+  <p class="section-subtitle">From first message to live website — no complicated process.</p>
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-number">1</div>
+      <h3>Tell Us What You Need</h3>
+      <p>Send us a message. Tell us about your business, what you like, and pick a plan. We'll handle the rest.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">2</div>
+      <h3>We Build, You Review</h3>
+      <p>We design and develop your website. You review it and request as many changes as you want — we take 100% responsibility for future bugs.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">3</div>
+      <h3>Go Live</h3>
+      <p>Once you're happy, we launch your website. We show you how to use the admin panel. You're in control.</p>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio-section">
+  <div class="section-label">Our Work</div>
+  <h2 class="section-title">Websites We've Built</h2>
+  <div class="portfolio-grid">
+    <a href="https://zaiqaspices.de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127858;</div>
+      <div class="p-info"><div class="p-name">Zaiqa Spices</div><div class="p-type">Restaurant &middot; Dortmund</div></div>
+    </a>
+    <a href="https://my-tibet-hause.vercel.app/" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127956;</div>
+      <div class="p-info"><div class="p-name">Tibet Hause</div><div class="p-type">Restaurant</div></div>
+    </a>
+    <a href="https://reciply.de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127859;</div>
+      <div class="p-info"><div class="p-name">Reciply</div><div class="p-type">Food Platform</div></div>
+    </a>
+    <a href="https://nathalie-danzer.vercel.app/de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#10024;</div>
+      <div class="p-info"><div class="p-name">Nathalie Danzer</div><div class="p-type">Personal Website</div></div>
+    </a>
   </div>
 </section>
 
@@ -864,52 +909,6 @@
   </div>
 </section>
 
-<section class="how-section">
-  <div class="section-label">How It Works</div>
-  <h2 class="section-title">3 Simple Steps</h2>
-  <p class="section-subtitle">From first message to live website — no complicated process.</p>
-  <div class="steps-grid">
-    <div class="step-card">
-      <div class="step-number">1</div>
-      <h3>Tell Us What You Need</h3>
-      <p>Send us a message. Tell us about your business, what you like, and pick a plan. We'll handle the rest.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">2</div>
-      <h3>We Build, You Review</h3>
-      <p>We design and develop your website. You review it and request as many changes as you want — we take 100% responsibility for future bugs.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">3</div>
-      <h3>Go Live</h3>
-      <p>Once you're happy, we launch your website. We show you how to use the admin panel. You're in control.</p>
-    </div>
-  </div>
-</section>
-
-<section class="portfolio-section">
-  <div class="section-label">Our Work</div>
-  <h2 class="section-title">Websites We've Built</h2>
-  <div class="portfolio-grid">
-    <a href="https://zaiqaspices.de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127858;</div>
-      <div class="p-info"><div class="p-name">Zaiqa Spices</div><div class="p-type">Restaurant &middot; Dortmund</div></div>
-    </a>
-    <a href="https://my-tibet-hause.vercel.app/" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127956;</div>
-      <div class="p-info"><div class="p-name">Tibet Hause</div><div class="p-type">Restaurant</div></div>
-    </a>
-    <a href="https://reciply.de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127859;</div>
-      <div class="p-info"><div class="p-name">Reciply</div><div class="p-type">Food Platform</div></div>
-    </a>
-    <a href="https://nathalie-danzer.vercel.app/de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#10024;</div>
-      <div class="p-info"><div class="p-name">Nathalie Danzer</div><div class="p-type">Personal Website</div></div>
-    </a>
-  </div>
-</section>
-
 <section class="cta-section" id="contact-en">
   <div class="section-label">Ready?</div>
   <h2 class="section-title">Let's Build Your Website</h2>
@@ -980,6 +979,52 @@
         <li><span class="icon">&#10003;</span> Ein Preis, alles inklusive</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="how-section">
+  <div class="section-label">So funktioniert's</div>
+  <h2 class="section-title">3 einfache Schritte</h2>
+  <p class="section-subtitle">Von der ersten Nachricht bis zur fertigen Website — kein komplizierter Prozess.</p>
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-number">1</div>
+      <h3>Erzählen Sie uns, was Sie brauchen</h3>
+      <p>Schreiben Sie uns. Erzählen Sie von Ihrem Unternehmen und wählen Sie ein Paket. Wir kümmern uns um den Rest.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">2</div>
+      <h3>Wir bauen, Sie prüfen</h3>
+      <p>Wir gestalten und entwickeln Ihre Website. Sie prüfen alles und fordern so viele Änderungen wie nötig an — wir übernehmen 100% Verantwortung für zukünftige Fehler.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">3</div>
+      <h3>Online gehen</h3>
+      <p>Wenn Sie zufrieden sind, starten wir Ihre Website. Wir zeigen Ihnen den Admin-Bereich. Sie haben die volle Kontrolle.</p>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio-section">
+  <div class="section-label">Unsere Arbeit</div>
+  <h2 class="section-title">Websites, die wir gebaut haben</h2>
+  <div class="portfolio-grid">
+    <a href="https://zaiqaspices.de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127858;</div>
+      <div class="p-info"><div class="p-name">Zaiqa Spices</div><div class="p-type">Restaurant &middot; Dortmund</div></div>
+    </a>
+    <a href="https://my-tibet-hause.vercel.app/" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127956;</div>
+      <div class="p-info"><div class="p-name">Tibet Hause</div><div class="p-type">Restaurant</div></div>
+    </a>
+    <a href="https://reciply.de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127859;</div>
+      <div class="p-info"><div class="p-name">Reciply</div><div class="p-type">Food-Plattform</div></div>
+    </a>
+    <a href="https://nathalie-danzer-five.vercel.app/" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#10024;</div>
+      <div class="p-info"><div class="p-name">Nathalie Danzer</div><div class="p-type">Persönliche Webseite</div></div>
+    </a>
   </div>
 </section>
 
@@ -1119,52 +1164,6 @@
   </div>
 </section>
 
-<section class="how-section">
-  <div class="section-label">So funktioniert's</div>
-  <h2 class="section-title">3 einfache Schritte</h2>
-  <p class="section-subtitle">Von der ersten Nachricht bis zur fertigen Website — kein komplizierter Prozess.</p>
-  <div class="steps-grid">
-    <div class="step-card">
-      <div class="step-number">1</div>
-      <h3>Erzählen Sie uns, was Sie brauchen</h3>
-      <p>Schreiben Sie uns. Erzählen Sie von Ihrem Unternehmen und wählen Sie ein Paket. Wir kümmern uns um den Rest.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">2</div>
-      <h3>Wir bauen, Sie prüfen</h3>
-      <p>Wir gestalten und entwickeln Ihre Website. Sie prüfen alles und fordern so viele Änderungen wie nötig an — wir übernehmen 100% Verantwortung für zukünftige Fehler.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">3</div>
-      <h3>Online gehen</h3>
-      <p>Wenn Sie zufrieden sind, starten wir Ihre Website. Wir zeigen Ihnen den Admin-Bereich. Sie haben die volle Kontrolle.</p>
-    </div>
-  </div>
-</section>
-
-<section class="portfolio-section">
-  <div class="section-label">Unsere Arbeit</div>
-  <h2 class="section-title">Websites, die wir gebaut haben</h2>
-  <div class="portfolio-grid">
-    <a href="https://zaiqaspices.de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127858;</div>
-      <div class="p-info"><div class="p-name">Zaiqa Spices</div><div class="p-type">Restaurant &middot; Dortmund</div></div>
-    </a>
-    <a href="https://my-tibet-hause.vercel.app/" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127956;</div>
-      <div class="p-info"><div class="p-name">Tibet Hause</div><div class="p-type">Restaurant</div></div>
-    </a>
-    <a href="https://reciply.de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127859;</div>
-      <div class="p-info"><div class="p-name">Reciply</div><div class="p-type">Food-Plattform</div></div>
-    </a>
-    <a href="https://nathalie-danzer.vercel.app/de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#10024;</div>
-      <div class="p-info"><div class="p-name">Nathalie Danzer</div><div class="p-type">Persönliche Webseite</div></div>
-    </a>
-  </div>
-</section>
-
 <section class="cta-section" id="contact-de">
   <div class="section-label">Bereit?</div>
   <h2 class="section-title">Lassen Sie uns Ihre Website bauen</h2>
@@ -1235,6 +1234,52 @@
         <li><span class="icon">&#10003;</span> Un prix, tout inclus</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="how-section">
+  <div class="section-label">Comment ça marche</div>
+  <h2 class="section-title">3 étapes simples</h2>
+  <p class="section-subtitle">Du premier message au site en ligne — aucun processus compliqué.</p>
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-number">1</div>
+      <h3>Dites-nous ce dont vous avez besoin</h3>
+      <p>Envoyez-nous un message. Parlez-nous de votre entreprise et choisissez un forfait. On s'occupe du reste.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">2</div>
+      <h3>On construit, vous validez</h3>
+      <p>On conçoit et développe votre site. Vous le vérifiez et demandez autant de modifications que vous voulez — nous assumons 100% de responsabilité pour les bugs futurs.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">3</div>
+      <h3>Mise en ligne</h3>
+      <p>Une fois satisfait, on lance votre site. On vous montre comment utiliser l'admin. Vous avez le contrôle.</p>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio-section">
+  <div class="section-label">Notre travail</div>
+  <h2 class="section-title">Sites web que nous avons créés</h2>
+  <div class="portfolio-grid">
+    <a href="https://zaiqaspices.de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127858;</div>
+      <div class="p-info"><div class="p-name">Zaiqa Spices</div><div class="p-type">Restaurant &middot; Dortmund</div></div>
+    </a>
+    <a href="https://my-tibet-hause.vercel.app/" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127956;</div>
+      <div class="p-info"><div class="p-name">Tibet Hause</div><div class="p-type">Restaurant</div></div>
+    </a>
+    <a href="https://reciply.de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127859;</div>
+      <div class="p-info"><div class="p-name">Reciply</div><div class="p-type">Plateforme culinaire</div></div>
+    </a>
+    <a href="https://nathalie-danzer.vercel.app/de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#10024;</div>
+      <div class="p-info"><div class="p-name">Nathalie Danzer</div><div class="p-type">Site personnel</div></div>
+    </a>
   </div>
 </section>
 
@@ -1374,52 +1419,6 @@
   </div>
 </section>
 
-<section class="how-section">
-  <div class="section-label">Comment ça marche</div>
-  <h2 class="section-title">3 étapes simples</h2>
-  <p class="section-subtitle">Du premier message au site en ligne — aucun processus compliqué.</p>
-  <div class="steps-grid">
-    <div class="step-card">
-      <div class="step-number">1</div>
-      <h3>Dites-nous ce dont vous avez besoin</h3>
-      <p>Envoyez-nous un message. Parlez-nous de votre entreprise et choisissez un forfait. On s'occupe du reste.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">2</div>
-      <h3>On construit, vous validez</h3>
-      <p>On conçoit et développe votre site. Vous le vérifiez et demandez autant de modifications que vous voulez — nous assumons 100% de responsabilité pour les bugs futurs.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">3</div>
-      <h3>Mise en ligne</h3>
-      <p>Une fois satisfait, on lance votre site. On vous montre comment utiliser l'admin. Vous avez le contrôle.</p>
-    </div>
-  </div>
-</section>
-
-<section class="portfolio-section">
-  <div class="section-label">Notre travail</div>
-  <h2 class="section-title">Sites web que nous avons créés</h2>
-  <div class="portfolio-grid">
-    <a href="https://zaiqaspices.de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127858;</div>
-      <div class="p-info"><div class="p-name">Zaiqa Spices</div><div class="p-type">Restaurant &middot; Dortmund</div></div>
-    </a>
-    <a href="https://my-tibet-hause.vercel.app/" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127956;</div>
-      <div class="p-info"><div class="p-name">Tibet Hause</div><div class="p-type">Restaurant</div></div>
-    </a>
-    <a href="https://reciply.de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127859;</div>
-      <div class="p-info"><div class="p-name">Reciply</div><div class="p-type">Plateforme culinaire</div></div>
-    </a>
-    <a href="https://nathalie-danzer.vercel.app/de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#10024;</div>
-      <div class="p-info"><div class="p-name">Nathalie Danzer</div><div class="p-type">Site personnel</div></div>
-    </a>
-  </div>
-</section>
-
 <section class="cta-section" id="contact-fr">
   <div class="section-label">Prêt ?</div>
   <h2 class="section-title">Construisons votre site web</h2>
@@ -1490,6 +1489,52 @@
         <li><span class="icon">&#10003;</span> Un prezzo, tutto incluso</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="how-section">
+  <div class="section-label">Come funziona</div>
+  <h2 class="section-title">3 semplici passi</h2>
+  <p class="section-subtitle">Dal primo messaggio al sito online — nessun processo complicato.</p>
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-number">1</div>
+      <h3>Dicci di cosa hai bisogno</h3>
+      <p>Inviaci un messaggio. Parlaci della tua attività e scegli un piano. Al resto pensiamo noi.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">2</div>
+      <h3>Noi costruiamo, tu verifichi</h3>
+      <p>Progettiamo e sviluppiamo il tuo sito. Tu lo verifichi e chiedi tutte le modifiche che vuoi — ci assumiamo il 100% di responsabilità per bug futuri.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">3</div>
+      <h3>Online</h3>
+      <p>Quando sei soddisfatto, lanciamo il tuo sito. Ti mostriamo come usare l'admin. Hai il controllo totale.</p>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio-section">
+  <div class="section-label">Il nostro lavoro</div>
+  <h2 class="section-title">Siti web che abbiamo creato</h2>
+  <div class="portfolio-grid">
+    <a href="https://zaiqaspices.de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127858;</div>
+      <div class="p-info"><div class="p-name">Zaiqa Spices</div><div class="p-type">Ristorante &middot; Dortmund</div></div>
+    </a>
+    <a href="https://my-tibet-hause.vercel.app/" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127956;</div>
+      <div class="p-info"><div class="p-name">Tibet Hause</div><div class="p-type">Ristorante</div></div>
+    </a>
+    <a href="https://reciply.de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127859;</div>
+      <div class="p-info"><div class="p-name">Reciply</div><div class="p-type">Piattaforma alimentare</div></div>
+    </a>
+    <a href="https://nathalie-danzer.vercel.app/de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#10024;</div>
+      <div class="p-info"><div class="p-name">Nathalie Danzer</div><div class="p-type">Sito personale</div></div>
+    </a>
   </div>
 </section>
 
@@ -1629,52 +1674,6 @@
   </div>
 </section>
 
-<section class="how-section">
-  <div class="section-label">Come funziona</div>
-  <h2 class="section-title">3 semplici passi</h2>
-  <p class="section-subtitle">Dal primo messaggio al sito online — nessun processo complicato.</p>
-  <div class="steps-grid">
-    <div class="step-card">
-      <div class="step-number">1</div>
-      <h3>Dicci di cosa hai bisogno</h3>
-      <p>Inviaci un messaggio. Parlaci della tua attività e scegli un piano. Al resto pensiamo noi.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">2</div>
-      <h3>Noi costruiamo, tu verifichi</h3>
-      <p>Progettiamo e sviluppiamo il tuo sito. Tu lo verifichi e chiedi tutte le modifiche che vuoi — ci assumiamo il 100% di responsabilità per bug futuri.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">3</div>
-      <h3>Online</h3>
-      <p>Quando sei soddisfatto, lanciamo il tuo sito. Ti mostriamo come usare l'admin. Hai il controllo totale.</p>
-    </div>
-  </div>
-</section>
-
-<section class="portfolio-section">
-  <div class="section-label">Il nostro lavoro</div>
-  <h2 class="section-title">Siti web che abbiamo creato</h2>
-  <div class="portfolio-grid">
-    <a href="https://zaiqaspices.de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127858;</div>
-      <div class="p-info"><div class="p-name">Zaiqa Spices</div><div class="p-type">Ristorante &middot; Dortmund</div></div>
-    </a>
-    <a href="https://my-tibet-hause.vercel.app/" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127956;</div>
-      <div class="p-info"><div class="p-name">Tibet Hause</div><div class="p-type">Ristorante</div></div>
-    </a>
-    <a href="https://reciply.de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127859;</div>
-      <div class="p-info"><div class="p-name">Reciply</div><div class="p-type">Piattaforma alimentare</div></div>
-    </a>
-    <a href="https://nathalie-danzer.vercel.app/de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#10024;</div>
-      <div class="p-info"><div class="p-name">Nathalie Danzer</div><div class="p-type">Sito personale</div></div>
-    </a>
-  </div>
-</section>
-
 <section class="cta-section" id="contact-it">
   <div class="section-label">Pronto?</div>
   <h2 class="section-title">Costruiamo il tuo sito web</h2>
@@ -1745,6 +1744,52 @@
         <li><span class="icon">&#10003;</span> Um preço, tudo incluído</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="how-section">
+  <div class="section-label">Como funciona</div>
+  <h2 class="section-title">3 passos simples</h2>
+  <p class="section-subtitle">Da primeira mensagem ao site no ar — sem processos complicados.</p>
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-number">1</div>
+      <h3>Conte-nos o que precisa</h3>
+      <p>Envie uma mensagem. Fale sobre seu negócio e escolha um plano. Cuidamos do resto.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">2</div>
+      <h3>Nós construímos, você revisa</h3>
+      <p>Projetamos e desenvolvemos seu site. Você revisa e pede quantas mudanças quiser — assumimos 100% de responsabilidade por bugs futuros.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">3</div>
+      <h3>Ir ao ar</h3>
+      <p>Quando estiver satisfeito, lançamos seu site. Mostramos como usar o admin. Você tem o controle.</p>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio-section">
+  <div class="section-label">Nosso trabalho</div>
+  <h2 class="section-title">Sites que construímos</h2>
+  <div class="portfolio-grid">
+    <a href="https://zaiqaspices.de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127858;</div>
+      <div class="p-info"><div class="p-name">Zaiqa Spices</div><div class="p-type">Restaurante &middot; Dortmund</div></div>
+    </a>
+    <a href="https://my-tibet-hause.vercel.app/" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127956;</div>
+      <div class="p-info"><div class="p-name">Tibet Hause</div><div class="p-type">Restaurante</div></div>
+    </a>
+    <a href="https://reciply.de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#127859;</div>
+      <div class="p-info"><div class="p-name">Reciply</div><div class="p-type">Plataforma de comida</div></div>
+    </a>
+    <a href="https://nathalie-danzer.vercel.app/de" target="_blank" class="portfolio-card">
+      <div class="p-icon">&#10024;</div>
+      <div class="p-info"><div class="p-name">Nathalie Danzer</div><div class="p-type">Site pessoal</div></div>
+    </a>
   </div>
 </section>
 
@@ -1881,52 +1926,6 @@
       <div class="addon-icon">&#128736;</div><div class="addon-name">Manutenção mensal</div><div class="addon-price">€100</div>
       <div class="addon-desc">Cuidamos de atualizações, correções e pequenas alterações todo mês. Envie uma mensagem e nós resolvemos.</div>
     </div>
-  </div>
-</section>
-
-<section class="how-section">
-  <div class="section-label">Como funciona</div>
-  <h2 class="section-title">3 passos simples</h2>
-  <p class="section-subtitle">Da primeira mensagem ao site no ar — sem processos complicados.</p>
-  <div class="steps-grid">
-    <div class="step-card">
-      <div class="step-number">1</div>
-      <h3>Conte-nos o que precisa</h3>
-      <p>Envie uma mensagem. Fale sobre seu negócio e escolha um plano. Cuidamos do resto.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">2</div>
-      <h3>Nós construímos, você revisa</h3>
-      <p>Projetamos e desenvolvemos seu site. Você revisa e pede quantas mudanças quiser — assumimos 100% de responsabilidade por bugs futuros.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">3</div>
-      <h3>Ir ao ar</h3>
-      <p>Quando estiver satisfeito, lançamos seu site. Mostramos como usar o admin. Você tem o controle.</p>
-    </div>
-  </div>
-</section>
-
-<section class="portfolio-section">
-  <div class="section-label">Nosso trabalho</div>
-  <h2 class="section-title">Sites que construímos</h2>
-  <div class="portfolio-grid">
-    <a href="https://zaiqaspices.de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127858;</div>
-      <div class="p-info"><div class="p-name">Zaiqa Spices</div><div class="p-type">Restaurante &middot; Dortmund</div></div>
-    </a>
-    <a href="https://my-tibet-hause.vercel.app/" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127956;</div>
-      <div class="p-info"><div class="p-name">Tibet Hause</div><div class="p-type">Restaurante</div></div>
-    </a>
-    <a href="https://reciply.de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#127859;</div>
-      <div class="p-info"><div class="p-name">Reciply</div><div class="p-type">Plataforma de comida</div></div>
-    </a>
-    <a href="https://nathalie-danzer.vercel.app/de" target="_blank" class="portfolio-card">
-      <div class="p-icon">&#10024;</div>
-      <div class="p-info"><div class="p-name">Nathalie Danzer</div><div class="p-type">Site pessoal</div></div>
-    </a>
   </div>
 </section>
 
